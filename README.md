@@ -16,7 +16,7 @@ flowchart LR
 
 # xhs-my-content-compliance
 
-> 专为**全行业华语创作者与品牌主（深度适配马来西亚华语语境）**打造的「小红书内容策略师 + 合规审核员 + 文案优化师 + 视觉与口播导演」开源 Agent Skill。
+> 专为 **全行业华语创作者与品牌主**（深度适配马来西亚华语语境）打造的「小红书内容策略师 + 合规审核员 + 文案优化师 + 视觉与口播导演」开源 Agent Skill。
 >
 > A universal, multi-niche Xiaohongshu (RedNote) content strategy, compliance audit, copywriting, and client-inquiry (CS) growth skill tailored for Malaysian Chinese creators and businesses.
 
