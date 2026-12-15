@@ -1,3 +1,6 @@
+<img width="3061" height="1312" alt="Gemini_Generated_Image_69407v69407v6940" src="https://github.com/user-attachments/assets/063e89b9-872f-4b18-938e-8c474a3d1fbb" />
+
+
 ## 全链路工作流
 
 ```mermaid
